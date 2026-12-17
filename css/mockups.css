@@ -1,0 +1,463 @@
+/* ==========================================================================
+   Product UI Mockups & Case Study Visual Artifacts
+   Crisp architectural frames inspired by real product UIs
+   ========================================================================== */
+
+.mockup-frame {
+  background-color: #FFFFFF;
+  border: 1.5px solid rgba(23, 23, 23, 0.16);
+  border-radius: 10px;
+  overflow: hidden;
+  font-family: var(--font-body);
+  color: #171717;
+}
+
+.mockup-frame--dark {
+  background-color: #161715;
+  border-color: rgba(23, 23, 23, 0.85);
+  color: #F7F7F4;
+}
+
+.mockup-chrome {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.55rem 0.85rem;
+  border-bottom: 1px solid rgba(23, 23, 23, 0.1);
+  background-color: rgba(238, 238, 234, 0.55);
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  color: #5E5E5A;
+}
+
+.mockup-frame--dark .mockup-chrome {
+  background-color: #1F201D;
+  border-bottom-color: rgba(247, 247, 244, 0.1);
+  color: #A6A6A1;
+}
+
+.mockup-dots {
+  display: inline-flex;
+  gap: 5px;
+}
+
+.mockup-dots span {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: rgba(23, 23, 23, 0.2);
+}
+
+.mockup-frame--dark .mockup-dots span {
+  background-color: rgba(247, 247, 244, 0.25);
+}
+
+.mockup-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 0.18rem 0.5rem;
+  border-radius: 999px;
+  font-family: var(--font-mono);
+  font-size: 0.64rem;
+  font-weight: 500;
+  background-color: #EEEEEA;
+  color: #171717;
+}
+
+.mockup-pill--lime {
+  background-color: #C7F36B;
+  color: #171717;
+  border: 1px solid rgba(23, 23, 23, 0.35);
+}
+
+.mockup-pill--dark {
+  background-color: #272824;
+  color: #F7F7F4;
+  border: 1px solid rgba(247, 247, 244, 0.14);
+}
+
+/* --------------------------------------------------------------------------
+   01 — Drone Learning Experience Mockup
+   -------------------------------------------------------------------------- */
+.drone-ui {
+  padding: 1rem;
+  display: grid;
+  gap: 0.9rem;
+}
+
+.drone-hud-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.9fr);
+  gap: 0.85rem;
+}
+
+@media (max-width: 680px) {
+  .drone-hud-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.drone-viewport {
+  position: relative;
+  border-radius: 8px;
+  border: 1px solid rgba(247, 247, 244, 0.14);
+  background: linear-gradient(180deg, #1E211D 0%, #141513 100%);
+  padding: 0.85rem;
+  min-height: 186px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.drone-viewport__top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  color: #C7F36B;
+}
+
+.drone-reticle {
+  margin-block: 0.5rem;
+  border: 1px dashed rgba(199, 243, 107, 0.38);
+  border-radius: 6px;
+  padding: 0.75rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.drone-sticks {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.6rem;
+}
+
+.stick-pad {
+  border: 1px solid rgba(247, 247, 244, 0.16);
+  border-radius: 8px;
+  padding: 0.55rem;
+  background-color: #1E201C;
+  text-align: center;
+}
+
+.stick-ring {
+  width: 50px;
+  height: 50px;
+  margin: 0.3rem auto;
+  border-radius: 50%;
+  border: 1px solid rgba(247, 247, 244, 0.22);
+  position: relative;
+  display: grid;
+  place-items: center;
+}
+
+.stick-knob {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background-color: #C7F36B;
+  transform: translate(5px, -4px);
+}
+
+.stick-pad small {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 0.6rem;
+  color: #A6A6A1;
+}
+
+.drone-lesson-panel {
+  border: 1px solid rgba(247, 247, 244, 0.12);
+  border-radius: 8px;
+  background-color: #1E201C;
+  padding: 0.85rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.drone-steps-9 {
+  display: grid;
+  grid-template-columns: repeat(9, minmax(0, 1fr));
+  gap: 4px;
+}
+
+.drone-step-bar {
+  height: 6px;
+  border-radius: 999px;
+  background-color: rgba(247, 247, 244, 0.14);
+}
+
+.drone-step-bar.is-done {
+  background-color: #C7F36B;
+}
+
+.drone-step-bar.is-current {
+  background-color: #F7F7F4;
+}
+
+/* --------------------------------------------------------------------------
+   02 — OTT Platform Admin Dashboard Mockup
+   -------------------------------------------------------------------------- */
+.ott-ui {
+  display: grid;
+  grid-template-columns: 128px minmax(0, 1fr);
+  min-height: 235px;
+}
+
+@media (max-width: 560px) {
+  .ott-ui {
+    grid-template-columns: 1fr;
+  }
+}
+
+.ott-sidebar {
+  background-color: #F7F7F4;
+  border-right: 1px solid rgba(23, 23, 23, 0.1);
+  padding: 0.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.ott-nav-item {
+  font-size: 0.72rem;
+  padding: 0.34rem 0.5rem;
+  border-radius: 5px;
+  color: #5E5E5A;
+  font-weight: 500;
+}
+
+.ott-nav-item.is-active {
+  background-color: #171717;
+  color: #F7F7F4;
+}
+
+.ott-main {
+  padding: 0.85rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.ott-table {
+  border: 1px solid rgba(23, 23, 23, 0.1);
+  border-radius: 6px;
+  overflow: hidden;
+  font-size: 0.72rem;
+}
+
+.ott-row {
+  display: grid;
+  grid-template-columns: 1.5fr 0.9fr 1fr;
+  gap: 0.5rem;
+  padding: 0.45rem 0.65rem;
+  border-bottom: 1px solid rgba(23, 23, 23, 0.08);
+  align-items: center;
+}
+
+.ott-row:last-child {
+  border-bottom: none;
+}
+
+.ott-row--head {
+  background-color: #F7F7F4;
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+  text-transform: uppercase;
+  color: #5E5E5A;
+}
+
+/* --------------------------------------------------------------------------
+   03 — AI Recruitment Workflow Mockup
+   -------------------------------------------------------------------------- */
+.ai-recruit-ui {
+  padding: 0.9rem;
+  display: grid;
+  gap: 0.75rem;
+}
+
+.recruit-columns {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.6rem;
+}
+
+@media (max-width: 560px) {
+  .recruit-columns {
+    grid-template-columns: 1fr;
+  }
+}
+
+.recruit-col {
+  background-color: #F7F7F4;
+  border: 1px solid rgba(23, 23, 23, 0.1);
+  border-radius: 7px;
+  padding: 0.6rem;
+  display: grid;
+  gap: 0.45rem;
+}
+
+.recruit-col__title {
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #5E5E5A;
+  display: flex;
+  justify-content: space-between;
+}
+
+.candidate-mini {
+  background-color: #FFFFFF;
+  border: 1px solid rgba(23, 23, 23, 0.12);
+  border-radius: 6px;
+  padding: 0.5rem;
+  font-size: 0.72rem;
+}
+
+.candidate-mini__skills {
+  margin-top: 0.35rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+}
+
+.skill-chip-xs {
+  padding: 0.12rem 0.38rem;
+  border-radius: 4px;
+  background-color: #EEEEEA;
+  font-family: var(--font-mono);
+  font-size: 0.58rem;
+}
+
+/* --------------------------------------------------------------------------
+   04 — LMS Gamification Mockup
+   -------------------------------------------------------------------------- */
+.lms-ui {
+  padding: 0.9rem;
+  display: grid;
+  gap: 0.75rem;
+}
+
+.lms-badges-row {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 0.45rem;
+}
+
+@media (max-width: 600px) {
+  .lms-badges-row {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.lms-badge-card {
+  border: 1px solid rgba(23, 23, 23, 0.12);
+  border-radius: 8px;
+  padding: 0.55rem 0.45rem;
+  text-align: center;
+  background-color: #F7F7F4;
+}
+
+.lms-badge-card.is-unlocked {
+  background-color: #FFFFFF;
+  border-color: #171717;
+}
+
+.lms-badge-icon {
+  width: 28px;
+  height: 28px;
+  margin: 0 auto 0.35rem;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  border: 1px solid #171717;
+  background-color: #EEEEEA;
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  font-weight: 700;
+}
+
+.lms-badge-card.is-unlocked .lms-badge-icon {
+  background-color: #C7F36B;
+}
+
+.lms-badge-name {
+  font-size: 0.66rem;
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.lms-progress-track {
+  height: 8px;
+  border-radius: 999px;
+  background-color: #EEEEEA;
+  overflow: hidden;
+  border: 1px solid rgba(23, 23, 23, 0.1);
+}
+
+.lms-progress-fill {
+  height: 100%;
+  width: 64%;
+  background-color: #C7F36B;
+  border-right: 1px solid #171717;
+}
+
+/* --------------------------------------------------------------------------
+   05 — Indian Potash Limited Approval Management System Mockup
+   -------------------------------------------------------------------------- */
+.ipl-ui {
+  padding: 0.9rem;
+  display: grid;
+  gap: 0.75rem;
+}
+
+.ipl-header-bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+  padding-bottom: 0.65rem;
+  border-bottom: 1px solid rgba(23, 23, 23, 0.1);
+}
+
+.ipl-queues {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.85fr);
+  gap: 0.75rem;
+}
+
+@media (max-width: 600px) {
+  .ipl-queues {
+    grid-template-columns: 1fr;
+  }
+}
+
+.ipl-token-card {
+  background-color: #F7F7F4;
+  border: 1px solid rgba(23, 23, 23, 0.12);
+  border-radius: 6px;
+  padding: 0.65rem;
+  display: grid;
+  gap: 0.45rem;
+  font-size: 0.7rem;
+}
+
+.wcag-pair {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.3rem 0.45rem;
+  border-radius: 4px;
+  border: 1px solid rgba(23, 23, 23, 0.12);
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+}

@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sanjeet — UI/UX &amp; Product Designer Portfolio</title>
+  <meta name="description" content="Portfolio of Sanjeet, a UI/UX and Product Designer with 3+ years of experience designing AI-powered products, SaaS dashboards, enterprise systems, and interactive learning experiences.">
+  <meta property="og:title" content="Sanjeet — UI/UX &amp; Product Designer">
+  <meta property="og:description" content="Designing digital experiences that make complex things feel simple. Explore selected case studies across SaaS, AI workflows, EdTech, and enterprise design systems.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#F7F7F4">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23171717'/%3E%3Ctext x='7' y='22' font-family='sans-serif' font-weight='700' font-size='16' fill='%23F7F7F4'%3ES%3C/text%3E%3Ccircle cx='23' cy='20' r='3' fill='%23C7F36B'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/mockups.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Sticky Navigation Bar -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#top" class="brand-wordmark" aria-label="Sanjeet Portfolio Home">
+        SANJEET<span class="brand-wordmark__dot" aria-hidden="true"></span>
+      </a>
+
+      <nav class="nav-right" aria-label="Primary navigation">
+        <ul class="nav-links" id="desktop-nav">
+          <li><a class="nav-link" href="#work" data-nav="work">Work</a></li>
+          <li><a class="nav-link" href="#about" data-nav="about">About</a></li>
+          <li><a class="nav-link" href="#expertise" data-nav="expertise">Expertise</a></li>
+          <li><a class="nav-link" href="#resume" data-nav="resume">Resume</a></li>
+          <li><a class="nav-link" href="#contact" data-nav="contact">Contact</a></li>
+        </ul>
+
+        <a href="#contact" class="btn btn--primary btn--sm nav-cta-desktop">Let's Talk &nearr;</a>
+
+        <button
+          type="button"
+          class="nav-toggle"
+          id="mobile-menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+          aria-label="Open navigation menu"
+        >
+          <span class="nav-toggle__lines" aria-hidden="true">
+            <span></span>
+            <span></span>
+          </span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+    <ul class="mobile-menu__links">
+      <li><a class="mobile-menu__link" href="#work"><span>Work</span><span>01</span></a></li>
+      <li><a class="mobile-menu__link" href="#about"><span>About</span><span>02</span></a></li>
+      <li><a class="mobile-menu__link" href="#expertise"><span>Expertise</span><span>03</span></a></li>
+      <li><a class="mobile-menu__link" href="#resume"><span>Resume</span><span>04</span></a></li>
+      <li><a class="mobile-menu__link" href="#contact"><span>Contact</span><span>05</span></a></li>
+    </ul>
+    <div class="mobile-menu__footer">
+      <a href="#contact" class="btn btn--accent">Let's Talk &nearr;</a>
+      <a href="assets/Sanjeet-Resume.pdf" download="Sanjeet-Product-Designer-Resume.pdf" class="btn btn--secondary">Download Resume &darr;</a>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero" id="top" aria-labelledby="hero-heading">
+      <div class="container">
+        <div class="hero-top-strip">
+          <span class="eyebrow">INDEPENDENTLY THINKING. INTENTIONALLY DESIGNING.</span>
+          <span class="availability-pill">
+            <span class="availability-pill__dot" aria-hidden="true"></span>
+            Open to exciting opportunities
+          </span>
+        </div>
+
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <h1 class="hero-headline" id="hero-heading">
+              Designing digital experiences that make <span class="hero-headline__highlight">complex</span> things feel simple.
+            </h1>
+
+            <p class="hero-description">
+              I'm Sanjeet, a UI/UX and Product Designer with 3+ years of experience turning complex problems into intuitive, accessible, and meaningful digital products.
+            </p>
+
+            <div class="hero-areas" aria-label="Core design focus areas">
+              <span class="area-tag">Product Design</span>
+              <span class="area-tag">UI/UX Design</span>
+              <span class="area-tag">AI-Powered Products</span>
+              <span class="area-tag">SaaS &amp; Dashboards</span>
+              <span class="area-tag">Design Systems</span>
+            </div>
+
+            <div class="hero-actions">
+              <a href="#work" class="btn btn--primary">Explore My Work &darr;</a>
+              <a href="assets/Sanjeet-Resume.pdf" download="Sanjeet-Product-Designer-Resume.pdf" class="btn btn--secondary">Download Resume</a>
+            </div>
+          </div>
+
+          <div class="hero-visual-col">
+            <aside class="hero-canvas" aria-label="Interactive design system specification preview">
+              <div class="hero-canvas__bar">
+                <span>SYSTEM SPEC / SANJEET.UI</span>
+                <div class="hero-canvas__mode-group" role="tablist" aria-label="Hero preview lens">
+                  <button type="button" class="hero-canvas__mode-btn is-active" data-hero-lens="tokens" role="tab" aria-selected="true">Tokens</button>
+                  <button type="button" class="hero-canvas__mode-btn" data-hero-lens="workflow" role="tab" aria-selected="false">Workflow</button>
+                </div>
+              </div>
+
+              <div class="hero-canvas__grid" id="hero-lens-panel">
+                <div class="spec-card spec-card--span-7">
+                  <div class="spec-card__label">Type Scale &amp; Hierarchy</div>
+                  <div class="specimen-aa">Aa</div>
+                  <p style="margin-top:0.55rem;font-size:0.82rem;color:var(--text-muted-aa);">Space Grotesk Display + Inter UI with tabular metrics for dense enterprise views.</p>
+                </div>
+
+                <div class="spec-card spec-card--dark spec-card--span-5">
+                  <div class="spec-card__label">Practice Focus</div>
+                  <div style="font-family:var(--font-display);font-size:1.85rem;font-weight:600;color:var(--accent);line-height:1.05;">3+ Yrs</div>
+                  <p style="margin-top:0.5rem;font-size:0.78rem;color:var(--text-on-dark-muted);">Research to developer-ready systems.</p>
+                </div>
+
+                <div class="spec-card spec-card--span-6">
+                  <div class="spec-card__label">Editorial Surface Tokens</div>
+                  <div class="token-swatches" aria-hidden="true">
+                    <span class="token-swatch" style="background:#F7F7F4;"></span>
+                    <span class="token-swatch" style="background:#EEEEEA;"></span>
+                    <span class="token-swatch" style="background:#C7F36B;"></span>
+                    <span class="token-swatch" style="background:#171717;"></span>
+                  </div>
+                  <p style="margin-top:0.55rem;font-family:var(--font-mono);font-size:0.68rem;color:var(--text-muted-aa);">#F7F7F4 / #C7F36B / #171717</p>
+                </div>
+
+                <div class="spec-card spec-card--span-6">
+                  <div class="spec-card__label">Accessibility Target</div>
+                  <div style="font-family:var(--font-display);font-size:1.15rem;font-weight:600;">WCAG AA / AAA</div>
+                  <p style="margin-top:0.35rem;font-size:0.8rem;color:var(--text-muted-aa);">Keyboard navigable, semantic clarity &amp; verified contrast.</p>
+                </div>
+              </div>
+            </aside>
+          </div>
+        </div>
+
+        <div class="hero-bottom-strip">
+          <div class="hero-metrics">
+            <div>
+              <div class="hero-metric__value">05 Case Studies</div>
+              <div class="hero-metric__label">EdTech, SaaS, AI Workflows &amp; Enterprise Systems</div>
+            </div>
+            <div>
+              <div class="hero-metric__value">End-to-End</div>
+              <div class="hero-metric__label">Discovery, IA, Systems, Prototyping &amp; Handoff</div>
+            </div>
+          </div>
+
+          <a href="#work" class="scroll-indicator">
+            <span class="scroll-indicator__line" aria-hidden="true"></span>
+            Scroll to explore work
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Selected Works -->
+    <section class="section" id="work" aria-labelledby="work-heading">
+      <div class="container">
+        <div class="section-header section-header--split">
+          <div>
+            <span class="eyebrow">01 / Selected Works</span>
+            <h2 class="section-title" id="work-heading" style="margin-top:0.65rem;">Selected Works</h2>
+          </div>
+          <p class="section-subtitle">
+            A collection of digital products, experiences, and design explorations where strategy meets thoughtful execution.
+          </p>
+        </div>
+
+        <!-- Editorial Discipline Filter -->
+        <div class="works-filter" role="group" aria-label="Filter projects by discipline">
+          <button type="button" class="filter-btn is-active" data-filter="all">All (05)</button>
+          <button type="button" class="filter-btn" data-filter="edtech">EdTech &amp; Learning</button>
+          <button type="button" class="filter-btn" data-filter="saas">SaaS &amp; Enterprise</button>
+          <button type="button" class="filter-btn" data-filter="ai">AI Workflows</button>
+        </div>
+
+        <!-- Dynamic Projects Grid -->
+        <div class="projects-grid" id="projects-grid"></div>
+
+        <!-- Additional Projects / Future Archive -->
+        <div class="additional-works" data-reveal>
+          <div>
+            <span class="eyebrow">Archive &amp; Ongoing Explorations</span>
+            <h3 style="font-family:var(--font-display);font-size:1.5rem;font-weight:600;margin-top:0.5rem;">Additional Projects &amp; Experiments</h3>
+            <p style="margin-top:0.6rem;font-size:0.94rem;color:var(--text-muted-aa);">
+              Dedicated space structured for upcoming freelance collaborations, AI interface prototypes, and design system explorations as new work ships.
+            </p>
+          </div>
+          <div class="additional-slots" id="additional-slots"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Me -->
+    <section class="section" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="about-grid">
+          <div>
+            <span class="eyebrow">02 / About</span>
+            <h2 class="section-title" id="about-heading" style="margin-top:0.65rem;">A little about me.</h2>
+          </div>
+
+          <div>
+            <div class="about-copy" data-reveal>
+              <p>
+                I'm a UI/UX and Product Designer passionate about creating meaningful digital experiences. I enjoy understanding complex problems, exploring user behavior, and transforming ideas into intuitive products.
+              </p>
+              <p>
+                My approach combines research, strategic thinking, interaction design, and visual craftsmanship. I believe good design is not just about making interfaces look beautiful; it's about making products useful, accessible, and effortless to use.
+              </p>
+              <p>
+                I'm particularly interested in AI-powered products, SaaS platforms, enterprise applications, and emerging technologies.
+              </p>
+            </div>
+
+            <div class="about-pillars" data-reveal>
+              <div class="pillar-item"><span class="pillar-item__mark" aria-hidden="true"></span>3+ Years of Experience</div>
+              <div class="pillar-item"><span class="pillar-item__mark" aria-hidden="true"></span>End-to-End Product Design</div>
+              <div class="pillar-item"><span class="pillar-item__mark" aria-hidden="true"></span>User-Centered Thinking</div>
+              <div class="pillar-item"><span class="pillar-item__mark" aria-hidden="true"></span>Design Systems</div>
+              <div class="pillar-item"><span class="pillar-item__mark" aria-hidden="true"></span>AI-Assisted Design Workflows</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills & Expertise -->
+    <section class="section" id="expertise" aria-labelledby="expertise-heading">
+      <div class="container">
+        <div class="section-header section-header--split">
+          <div>
+            <span class="eyebrow">03 / Capabilities</span>
+            <h2 class="section-title" id="expertise-heading" style="margin-top:0.65rem;">Skills &amp; Expertise</h2>
+          </div>
+          <p class="section-subtitle">
+            Core product design capabilities, visual craft disciplines, design systems architecture, tools, and product domains.
+          </p>
+        </div>
+
+        <div class="expertise-grid" data-reveal>
+          <div class="expertise-row">
+            <div class="expertise-row__title-wrap">
+              <span class="expertise-row__num">01</span>
+              <h3 class="expertise-row__title">Product &amp; UX Design</h3>
+            </div>
+            <ul class="expertise-tags">
+              <li class="expertise-tag">User Research</li>
+              <li class="expertise-tag">User Personas</li>
+              <li class="expertise-tag">User Journey Mapping</li>
+              <li class="expertise-tag">Information Architecture</li>
+              <li class="expertise-tag">User Flows</li>
+              <li class="expertise-tag">Wireframing</li>
+              <li class="expertise-tag">Interaction Design</li>
+              <li class="expertise-tag">Usability Principles</li>
+              <li class="expertise-tag">Accessibility</li>
+            </ul>
+          </div>
+
+          <div class="expertise-row">
+            <div class="expertise-row__title-wrap">
+              <span class="expertise-row__num">02</span>
+              <h3 class="expertise-row__title">UI &amp; Visual Design</h3>
+            </div>
+            <ul class="expertise-tags">
+              <li class="expertise-tag">High-Fidelity UI Design</li>
+              <li class="expertise-tag">Responsive Design</li>
+              <li class="expertise-tag">Visual Hierarchy</li>
+              <li class="expertise-tag">Typography</li>
+              <li class="expertise-tag">Color Theory</li>
+              <li class="expertise-tag">Layout &amp; Composition</li>
+              <li class="expertise-tag">Prototyping</li>
+              <li class="expertise-tag">Micro-interactions</li>
+            </ul>
+          </div>
+
+          <div class="expertise-row">
+            <div class="expertise-row__title-wrap">
+              <span class="expertise-row__num">03</span>
+              <h3 class="expertise-row__title">Design Systems</h3>
+            </div>
+            <ul class="expertise-tags">
+              <li class="expertise-tag">Design Tokens</li>
+              <li class="expertise-tag">Components &amp; Variants</li>
+              <li class="expertise-tag">Auto Layout</li>
+              <li class="expertise-tag">Design Libraries</li>
+              <li class="expertise-tag">Documentation</li>
+              <li class="expertise-tag">Developer Handoff</li>
+            </ul>
+          </div>
+
+          <div class="expertise-row">
+            <div class="expertise-row__title-wrap">
+              <span class="expertise-row__num">04</span>
+              <h3 class="expertise-row__title">Tools &amp; Technologies</h3>
+            </div>
+            <ul class="expertise-tags">
+              <li class="expertise-tag">Figma</li>
+              <li class="expertise-tag">FigJam</li>
+              <li class="expertise-tag">Adobe Photoshop</li>
+              <li class="expertise-tag">Adobe Illustrator</li>
+              <li class="expertise-tag">Framer</li>
+              <li class="expertise-tag">AI Design Tools</li>
+              <li class="expertise-tag">Basic HTML/CSS understanding</li>
+              <li class="expertise-tag">AI Prompt Engineering</li>
+            </ul>
+          </div>
+
+          <div class="expertise-row">
+            <div class="expertise-row__title-wrap">
+              <span class="expertise-row__num">05</span>
+              <h3 class="expertise-row__title">Product Domains</h3>
+            </div>
+            <ul class="expertise-tags">
+              <li class="expertise-tag">AI Products</li>
+              <li class="expertise-tag">SaaS Platforms</li>
+              <li class="expertise-tag">B2B Applications</li>
+              <li class="expertise-tag">Fintech</li>
+              <li class="expertise-tag">Enterprise Dashboards</li>
+              <li class="expertise-tag">EdTech</li>
+              <li class="expertise-tag">Learning Experiences</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience & Journey -->
+    <section class="section" id="experience" aria-labelledby="experience-heading">
+      <div class="container">
+        <div class="section-header section-header--split">
+          <div>
+            <span class="eyebrow">04 / Experience</span>
+            <h2 class="section-title" id="experience-heading" style="margin-top:0.65rem;">Experience &amp; Journey</h2>
+          </div>
+          <p class="section-subtitle">
+            UI/UX Designer / Product Designer — 3+ years of experience. Structured below with editable career slots ready to populate from verified employment records.
+          </p>
+        </div>
+
+        <div class="timeline" id="experience-timeline" data-reveal></div>
+      </div>
+    </section>
+
+    <!-- My Design Process -->
+    <section class="section" id="process" aria-labelledby="process-heading">
+      <div class="container">
+        <div class="section-header section-header--split">
+          <div>
+            <span class="eyebrow">05 / Methodology</span>
+            <h2 class="section-title" id="process-heading" style="margin-top:0.65rem;">My Design Process</h2>
+          </div>
+          <p class="section-subtitle">
+            A structured five-stage approach that keeps product thinking grounded in user needs and engineering clarity.
+          </p>
+        </div>
+
+        <ol class="process-track" data-reveal>
+          <li class="process-step">
+            <div class="process-step__num"><span>01</span><span class="process-step__dot" aria-hidden="true"></span></div>
+            <div>
+              <h3 class="process-step__title">Discover</h3>
+              <p class="process-step__desc">Understand the problem, business objectives, users, and requirements.</p>
+            </div>
+          </li>
+          <li class="process-step">
+            <div class="process-step__num"><span>02</span><span class="process-step__dot" aria-hidden="true"></span></div>
+            <div>
+              <h3 class="process-step__title">Define</h3>
+              <p class="process-step__desc">Identify pain points, prioritize problems, and establish design direction.</p>
+            </div>
+          </li>
+          <li class="process-step">
+            <div class="process-step__num"><span>03</span><span class="process-step__dot" aria-hidden="true"></span></div>
+            <div>
+              <h3 class="process-step__title">Explore</h3>
+              <p class="process-step__desc">Develop user flows, information architecture, wireframes, and concepts.</p>
+            </div>
+          </li>
+          <li class="process-step">
+            <div class="process-step__num"><span>04</span><span class="process-step__dot" aria-hidden="true"></span></div>
+            <div>
+              <h3 class="process-step__title">Design</h3>
+              <p class="process-step__desc">Create high-fidelity interfaces, components, prototypes, and design systems.</p>
+            </div>
+          </li>
+          <li class="process-step">
+            <div class="process-step__num"><span>05</span><span class="process-step__dot" aria-hidden="true"></span></div>
+            <div>
+              <h3 class="process-step__title">Deliver</h3>
+              <p class="process-step__desc">Validate interactions, document decisions, and collaborate with developers.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- AI & Innovation -->
+    <section class="section" id="ai-innovation" aria-labelledby="ai-heading">
+      <div class="container">
+        <div class="ai-grid">
+          <div>
+            <span class="eyebrow">06 / AI &amp; Innovation</span>
+            <h2 class="section-title" id="ai-heading" style="margin-top:0.65rem;">Designing for what's next.</h2>
+            <p class="section-subtitle" style="margin-top:1rem;">
+              I'm interested in how artificial intelligence can improve the way we design, build, and experience digital products.
+            </p>
+
+            <ul class="ai-areas-list">
+              <li class="ai-area-item"><span>AI-powered product experiences</span><span class="ai-area-item__tag">Product UX</span></li>
+              <li class="ai-area-item"><span>AI-assisted design workflows</span><span class="ai-area-item__tag">Process</span></li>
+              <li class="ai-area-item"><span>Prompt engineering</span><span class="ai-area-item__tag">Interaction</span></li>
+              <li class="ai-area-item"><span>Generative UI exploration</span><span class="ai-area-item__tag">Interface</span></li>
+              <li class="ai-area-item"><span>Intelligent dashboards</span><span class="ai-area-item__tag">Analytics</span></li>
+              <li class="ai-area-item"><span>Human-AI interaction</span><span class="ai-area-item__tag">Trust &amp; Control</span></li>
+            </ul>
+          </div>
+
+          <div class="ai-schematic" data-reveal>
+            <div class="ai-schematic__tabs" role="tablist" aria-label="AI exploration modes">
+              <button type="button" class="ai-tab is-active" data-ai-mode="product" role="tab" aria-selected="true">Human-AI Product</button>
+              <button type="button" class="ai-tab" data-ai-mode="workflow" role="tab" aria-selected="false">AI Design Workflow</button>
+              <button type="button" class="ai-tab" data-ai-mode="genui" role="tab" aria-selected="false">Generative UI</button>
+            </div>
+
+            <div class="ai-pipeline" id="ai-pipeline-display"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Resume Section (Dark Background Contrast) -->
+    <section class="section bg-dark" id="resume" aria-labelledby="resume-heading">
+      <div class="container">
+        <div class="resume-panel">
+          <div>
+            <span class="eyebrow eyebrow--dark">07 / Curriculum Vitae</span>
+            <h2 class="resume-headline" id="resume-heading" style="margin-top:0.75rem;">Want to know more about my journey?</h2>
+            <p class="resume-desc">
+              Explore my experience, skills, design approach, and professional journey in detail.
+            </p>
+
+            <div class="resume-actions">
+              <a
+                href="assets/Sanjeet-Resume.pdf"
+                download="Sanjeet-Product-Designer-Resume.pdf"
+                class="btn btn--accent"
+                id="download-resume-btn"
+              >
+                Download My Resume &darr;
+              </a>
+              <a
+                href="assets/Sanjeet-Resume.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn--dark-outline"
+              >
+                View Resume &nearr;
+              </a>
+            </div>
+          </div>
+
+          <div class="resume-preview-card" data-reveal>
+            <div class="resume-preview-card__top">
+              <span>FILE: Sanjeet-Resume.pdf</span>
+              <span class="mockup-pill mockup-pill--lime">PDF Asset Ready</span>
+            </div>
+            <div class="resume-preview-card__rows">
+              <div class="resume-preview-row">
+                <span>Role</span>
+                <strong>UI/UX &amp; Product Designer</strong>
+              </div>
+              <div class="resume-preview-row">
+                <span>Experience</span>
+                <strong>3+ Years</strong>
+              </div>
+              <div class="resume-preview-row">
+                <span>Core Focus</span>
+                <strong>SaaS, AI UX, Design Systems</strong>
+              </div>
+              <div class="resume-preview-row" style="border-bottom:none;padding-bottom:0;">
+                <span>Asset Path</span>
+                <code style="font-family:var(--font-mono);font-size:0.8rem;">assets/Sanjeet-Resume.pdf</code>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="contact-grid">
+          <div>
+            <span class="eyebrow">08 / Contact</span>
+            <h2 class="contact-headline" id="contact-heading" style="margin-top:0.65rem;">Have a good problem? Let's solve it together.</h2>
+            <p class="section-subtitle" style="margin-top:1rem;">
+              I'm always interested in connecting with people building meaningful products, exploring new ideas, and creating thoughtful digital experiences.
+            </p>
+
+            <ul class="contact-list" id="contact-details-list"></ul>
+          </div>
+
+          <form class="contact-form" id="contact-form" novalidate>
+            <div class="form-row">
+              <div class="field">
+                <label for="contact-name">Name</label>
+                <input id="contact-name" name="name" type="text" placeholder="Your full name" required autocomplete="name">
+              </div>
+              <div class="field">
+                <label for="contact-email">Email</label>
+                <input id="contact-email" name="email" type="email" placeholder="you@company.com" required autocomplete="email">
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="contact-subject">Subject</label>
+              <input id="contact-subject" name="subject" type="text" placeholder="Product design role, project, or collaboration" required>
+            </div>
+
+            <div class="field">
+              <label for="contact-message">Message</label>
+              <textarea id="contact-message" name="message" placeholder="Tell me about the product, problem space, or opportunity..." required></textarea>
+            </div>
+
+            <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem;">
+              <button type="submit" class="btn btn--primary">Send Message &nearr;</button>
+              <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Minimal Editorial Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-left">SANJEET — PRODUCT DESIGNER</div>
+        <div class="footer-center">Designing with purpose. Creating with intent.</div>
+        <div class="footer-right" id="footer-social-links"></div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 Sanjeet. All rights reserved.</span>
+        <button type="button" class="back-to-top" id="back-to-top">&uarr; Back to top</button>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/projects-data.js"></script>
+  <script src="js/mockups.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
